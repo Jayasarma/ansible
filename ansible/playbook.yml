@@ -1,0 +1,29 @@
+
+name: Sample playbook
+hosts: fedora
+become: yes
+become_method: sudo
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
